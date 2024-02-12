@@ -15,11 +15,11 @@ To address this issue, two Python scripts are employed:
 
 
 2. Rename QC_[VARIABLE] to [VARIABLE]_QC:
-   - Controllo_QC_renamed.py the QC_[VARIABLE] parameter is renamed to [VARIABLE]_QC
+   - 2_Check_on_qc_name.py the QC_[VARIABLE] parameter is renamed to [VARIABLE]_QC
 
 
 3. Generate float_index.txt
-   - dump_index.py script to regenerate the float_index.txt file. 
+   - 3_dump_index.py script to regenerate the float_index.txt file. 
 
 
  
