@@ -1,15 +1,15 @@
-Yr_Climfloat_netcdf.py
+**Yr_Climfloat_netcdf.py**
 This script computes the yearly vertical climatologies of a specific BGC-Argo variable across various Mediterranean sub-basins.
 
-Input:
+**Input:**
 BGC-Argo Float Profiles: Data for a specific variable (--variable) and time range selected for each sub-basin.
 
-Method:
+**Method:**
 Profile Interpolation: For each sub-basin, profiles are interpolated onto the model depth levels to standardize measurements across all sub-basins.
 
 Computation of Averages & Standard Deviations: The script calculates vertical averages and standard deviations for each sub-basin, providing a robust representation of the data.
 
-Output:
+**Output:**
 PNG Figures: The script generates vertical profile plots for each sub-basin, which are saved as PNG files, offering a visual comparison of the profiles.
 
 CSV Files: The interpolated profile data for each sub-basin is saved as CSV files, enabling further analysis and validation.
