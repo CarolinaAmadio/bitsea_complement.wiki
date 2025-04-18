@@ -8,8 +8,7 @@ The repository is organized in the following sections:
 Main Sections:
 
 
-* [CLIMATOLOGIES](https://github.com/CarolinaAmadio/bitsea_complement/wiki/CLIMATOLOGIES)  
-  Scripts for generating and plotting climatological data.
+* [CLIMATOLOGIES](https://github.com/CarolinaAmadio/bitsea_complement/wiki/CLIMATOLOGIES) --> Scripts for generating and plotting climatological data.
 
 * [CREATE_superfloat_SUBSET](https://github.com/CarolinaAmadio/bitsea_complement/wiki/CREATE_superfloat_SUBSET)
 Tools for creating subsets from the superfloat dataset.
