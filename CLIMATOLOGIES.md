@@ -9,5 +9,7 @@ These scripts include tools:
 
 - [Yr_Climfloat_netcdf.py](https://github.com/CarolinaAmadio/bitsea_complement/wiki/Yr_Climfloat_netcdf.py): Creating climatological averages   and plots all profiles used for each subbasin in med
 
+- [compare_clima.py](https://github.com/CarolinaAmadio/bitsea_complement/wiki/compare_clima.py): it compares vertical   
+   climatologies from BGC-Argo floats and insitu datasets in each Mediterranean sub-basin
 
 ← [Back to Main Sections](https://github.com/CarolinaAmadio/bitsea_complement/wiki)
