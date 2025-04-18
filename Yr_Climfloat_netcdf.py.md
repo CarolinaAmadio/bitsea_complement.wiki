@@ -20,4 +20,6 @@ yr_Avg_<variable>.nc: Contains the mean values of the interpolated profiles for 
 
 yr_Std_<variable>.nc: Contains the standard deviations of the profiles, offering insight into the variability across the sub-basins.
 
-![nwm_O2o](https://github.com/user-attachments/assets/e63e9eee-9bee-467c-b3d2-64c930c3fcc9)
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/e63e9eee-9bee-467c-b3d2-64c930c3fcc9" width="40%" />
+</p>
