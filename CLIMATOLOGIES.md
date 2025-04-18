@@ -1,13 +1,12 @@
-# Climatologies
+###  📄 [0_count_avai_nprofiles.py](https://github.com/CarolinaAmadio/bitsea_complement/wiki/0_count_avai_nprofiles.py)
 
-Scripts to calculate climatologies from different datasets (BGC-Argo and in situ data).
+This script performs the following tasks:
 
-These scripts include tools:
+- **Counts  available BGC-Argo float profiles** per basin, using the  full dataset (climatological months).
+- **Plots the distribution** of available profiles across climatological months (January to December).
 
-- [0_count_avai_nprofiles.py](https://github.com/CarolinaAmadio/bitsea_complement/wiki/0_count_avai_nprofiles.py): counts the available BGC-Argo float profiles per basin and plots their monthly distribution.
+It uses the function `timerequestors.Clim_month()` to assign all BGC-Argo profiles to a specific climatological month, enabling aggregation **independent of the specific year**.
 
-- Aggregating data by depth and time
-- Creating climatological averages
-- Exporting the results for visualization or further analysis
+This is useful for assessing **temporal coverage** of the dataset before computing climatologies.
 
-← [Back to Main Sections](https://github.com/CarolinaAmadio/bitsea_complement/wiki)
+[← Back to Main Sections](https://github.com/CarolinaAmadio/bitsea_complement/wiki)
