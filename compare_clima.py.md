@@ -18,7 +18,7 @@ This script compares vertical climatologies from BGC-Argo floats and in situ dat
 ### Example Plots
 
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/0aeeeca0-6526-4ccc-8a20-20ece7ad3fc8" width="40%" />
+    <img src="https://github.com/user-attachments/assets/0aeeeca0-6526-4ccc-8a20-20ece7ad3fc8" width="90%" />
 </p>
 
 
