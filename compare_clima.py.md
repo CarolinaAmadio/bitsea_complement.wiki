@@ -17,4 +17,7 @@ Output:
 PNG Figures: Vertical profile plots for each sub-basin, showing the comparison between BGC-Argo and in situ data. These plots are saved as PNG files.
 
 NetCDF Files: The script does not modify or create new NetCDF files but uses pre-existing files to generate the comparison.
+![Screen Shot 2025-04-18 at 21 40 26](https://github.com/user-attachments/assets/0aeeeca0-6526-4ccc-8a20-20ece7ad3fc8)
+
+
 
