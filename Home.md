@@ -1,6 +1,6 @@
 Welcome to the bitsea_complement wiki!
  
-This repository provides complementary tools and functionalities to the [bit.sea](https://github.com/ogs-community/bit.sea) package developed at OGS.
+This repository provides complementary tools and functionalities to the bit.sea package developed at OGS (https://github.com/ogs-community/bit.sea).
 
 bitsea_complement includes scripts and utilities for managing and processing oceanographic data.
 The repository is organized in the following sections: 
