@@ -17,7 +17,7 @@ This is useful for assessing **temporal coverage** of the dataset before computi
 *Figure 1: Monthly distribution of profiles for the selected basin (saved locally as csv).*
 
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/b82b8cb9-d51f-418e-841c-382ea28519a2" width="40%" />
+    <img src="https://github.com/user-attachments/assets/b82b8cb9-d51f-418e-841c-382ea28519a2" width="55%" />
 </p>
 *Figure 2: Profiles distribution across different basins (saved locally as png).*
 
