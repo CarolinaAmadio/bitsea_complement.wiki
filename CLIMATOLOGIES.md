@@ -8,4 +8,4 @@ These scripts include tools for:
 - Creating climatological averages
 - Exporting the results for visualization or further analysis
 
-← [Back to Main Sections](https://github.com/ogs-username/bitsea_complement/wiki)
+← [Back to Main Sections](https://github.com/CarolinaAmadio/bitsea_complement/wiki)
