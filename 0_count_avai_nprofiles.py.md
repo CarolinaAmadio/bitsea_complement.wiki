@@ -21,4 +21,4 @@ This is useful for assessing **temporal coverage** of the dataset before computi
 </p>
 *Figure 2: Profiles distribution across different basins (saved locally as png).*
 
-[← Back to Main Sections](https://github.com/CarolinaAmadio/bitsea_complement/wiki/CLIMATOLOGIES)
+[← Back to CLIMATOLOGIES Sections](https://github.com/CarolinaAmadio/bitsea_complement/wiki/CLIMATOLOGIES)
