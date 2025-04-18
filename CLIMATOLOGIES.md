@@ -1,6 +1,7 @@
 ## Climatologies
 
 Scripts to calculate climatologies from different datasets (BGC-Argo and in situ data).
+Used to calculate IC per O2 per run V12C in g100
 
 These scripts include tools:
 
