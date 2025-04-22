@@ -12,4 +12,6 @@ These scripts include tools:
 - [compare_clima.py](https://github.com/CarolinaAmadio/bitsea_complement/wiki/compare_clima.py): it compares vertical   
    climatologies from BGC-Argo floats and insitu datasets in each Mediterranean sub-basin
 
+pptx at https://docs.google.com/presentation/d/1xABAmMnFpKHq9q35Gz6DXQKnPXWG5W4l-oeiVtEks48/edit#slide=id.g3524ae2bfe8_0_25
+
 ← [Back to Main Sections](https://github.com/CarolinaAmadio/bitsea_complement/wiki)
